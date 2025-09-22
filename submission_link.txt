@@ -1,0 +1,6 @@
+Paste this URL into iCollege (txt file), replacing 'yourlogin' with your actual login:
+
+http://codd.cs.gsu.edu/~yourlogin/index.html
+
+Example demo image link format (do not submit the image itself):
+http://codd.cs.gsu.edu/~lhenry23/testing/DemoPage.PNG
